@@ -1,6 +1,6 @@
-# Round site
+# Pubward site
 
-Public Privacy, Terms, and landing pages for App Store Connect.
+Public Privacy, Terms, and landing and support pages for App Store Connect (app name: Pubward).
 
 This repository contains **no iOS app source**.
 
